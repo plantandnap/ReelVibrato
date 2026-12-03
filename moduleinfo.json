@@ -1,0 +1,60 @@
+{
+  "Name": "Reel Vibrato",
+  "Version": "1.0.0",
+  "Factory Info": {
+    "Vendor": "Reel Vibrato",
+    "URL": "",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB526C766252766231",
+      "Category": "Audio Module Class",
+      "Name": "Reel Vibrato",
+      "Vendor": "Reel Vibrato",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.7.12",
+      "Sub Categories": [
+        "Fx",
+        "Modulation",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD526C766252766231",
+      "Category": "Component Controller Class",
+      "Name": "Reel Vibrato",
+      "Vendor": "Reel Vibrato",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.7.12",
+      "Sub Categories": [
+        "Fx",
+        "Modulation",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF01C0DEF00D526C766252766231",
+      "Category": "Plugin Compatibility Class",
+      "Name": "Reel Vibrato",
+      "Vendor": "Reel Vibrato",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.7.12",
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
